@@ -1,0 +1,14 @@
+CACHE MANIFEST
+# v1.1 - OceanBoxHEN14.05 Offline
+
+CACHE:
+index.html
+main.js
+rpc_worker.js
+goldhen.bin
+f.ttf
+logo.png
+logo_raw.png
+
+NETWORK:
+*
